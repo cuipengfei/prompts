@@ -134,7 +134,7 @@
 | 📚 启智 | `evolutionary-architecture` | 进化式架构藏经 - 适应性函数、增量变更、架构量子 |
 | 📚 启智 | `exploring-generative-ai` | Exploring Generative AI 三十一篇官文并一篇续作之藏，论编程佐理、agentic coding、harness engineering、context engineering 与 local models |
 | 🤝 协同 | `improve-skill` | 磨砺旧器 - 判其源流，按会话之证补缺或炼心得 |
-| 🤝 协同 | `no-bs` | 据证直断、不假圆融；事止于所托，文风朴实恒常 |
+| 🤝 协同 | `no-bs` | 据证直断、以行述理明六问（who/when/what/where/how/why）、文辞自明，并兼 `bro` 俗言重述，恒除 AI 浮腔 |
 | 🔧 神通 | `github-repo-osint` | 仓库探赜 - 分层简报、star 真伪之察、证据分级 |
 | 🔧 神通 | `fuck` | 用者怒斥之际，回视偏差而正其道 |
 | 🛠 俗务 | `talk-behavior` | 随所问陈功用、流程与机理，保留必要名称、准确数值与条件，省去无关代码 |
