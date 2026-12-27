@@ -1,0 +1,11 @@
+{
+  "name": "da-fo-ye-detector",
+  "version": "0.1.0",
+  "description": "[Skill] 大佛爷检测器 - 剥离技术标准、架构平台、中台提案与大厂案例里的概念包装与设卡官僚，区分真实工程价值与一线成本转嫁，给出明确取舍定性。",
+  "author": {
+    "name": "cuipengfei",
+    "email": "cuipengfei@gmail.com"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/cuipengfei/prompts"
+}

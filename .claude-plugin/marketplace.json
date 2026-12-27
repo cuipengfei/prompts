@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "prompts",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "description": "AI 编程助手指令框架 - 细粒度可选安装的 commands、hooks、output-styles 和 skills",
   "owner": {
     "name": "cuipengfei",
@@ -198,6 +198,12 @@
       "name": "restating-complete-answers",
       "description": "[Skill] 收到顾问反馈或用户纠错需修正上一条回复时，交付合并后的完整重述版而非修正点补丁列表",
       "source": "./plugins/restating-complete-answers",
+      "category": "productivity"
+    },
+    {
+      "name": "da-fo-ye-detector",
+      "description": "[Skill] 大佛爷检测器 - 剥离技术标准、架构平台、中台提案与大厂案例里的概念包装与设卡官僚，区分真实工程价值与一线成本转嫁，给出明确取舍定性。",
+      "source": "./plugins/da-fo-ye-detector",
       "category": "productivity"
     }
   ]

@@ -98,11 +98,11 @@ This repository now supports the Claude Code plugin system! **Each feature is an
 # Add marketplace (one-time)
 /plugin marketplace add cuipengfei/prompts
 
-# View all 32 available plugins
+# View all 33 available plugins
 /plugin list
 ```
 
-### Available Plugins (32 Independent Plugins)
+### Available Plugins (33 Independent Plugins)
 
 Users can selectively install any combination:
 
@@ -140,6 +140,7 @@ Users can selectively install any combination:
 | 🛠 Productivity | `talk-behavior` | Explain the use, flow, or mechanism the question calls for; preserve needed names, exact numbers, and conditions, and omit irrelevant implementation details |
 | 🛠 Productivity | `note` | Session notes: save important information and reread it after compaction to supplement the remaining context |
 | 🛠 Productivity | `restating-complete-answers` | When revising a previous reply after feedback or correction, deliver the complete restated answer rather than a patch list |
+| 🛠 Productivity | `da-fo-ye-detector` | Da-Fo-Ye detector: separate real engineering value from buzzword rebranding, gatekeeping platforms, and cost shifted onto frontline developers, with a clear adopt/skip verdict |
 
 ### Installation Examples
 
@@ -158,7 +159,7 @@ Users can selectively install any combination:
 # Usage: /recall or /recall auth-patterns
 
 # Install all
-/plugin install improve-prompt desktop-notify natural-writing structured-responder foundational-principles quality-standards programming-workflow testing-guidelines planning-workflow ba-collaboration response-guidelines sequential-thinking shortcut-system zellij-control session-learn codex debate deep-research jpm-voice cline-kanban help-me-read uncharted jichang evolutionary-architecture exploring-generative-ai improve-skill no-bs github-repo-osint fuck talk-behavior note restating-complete-answers
+/plugin install improve-prompt desktop-notify natural-writing structured-responder foundational-principles quality-standards programming-workflow testing-guidelines planning-workflow ba-collaboration response-guidelines sequential-thinking shortcut-system zellij-control session-learn codex debate deep-research jpm-voice cline-kanban help-me-read uncharted jichang evolutionary-architecture exploring-generative-ai improve-skill no-bs github-repo-osint fuck talk-behavior note restating-complete-answers da-fo-ye-detector
 ```
 
 ## OpenCode Plugins

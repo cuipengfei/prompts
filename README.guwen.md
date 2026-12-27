@@ -98,11 +98,11 @@
 # 添仙阁（一次即可）
 /plugin marketplace add cuipengfei/prompts
 
-# 览三十二宝
+# 览三十三宝
 /plugin list
 ```
 
-### 仙器目录（三十二件独立仙器）
+### 仙器目录（三十三件独立仙器）
 
 觅者可择需而取，勿须尽纳：
 
@@ -140,6 +140,7 @@
 | 🛠 俗务 | `talk-behavior` | 随所问陈功用、流程与机理，保留必要名称、准确数值与条件，省去无关代码 |
 | 🛠 俗务 | `note` | 记会话之要，压缩后复读，以补留存之言 |
 | 🛠 俗务 | `restating-complete-answers` | 纳谏改误之际，重陈完篇之答，不作零碎补丁 |
+| 🛠 俗务 | `da-fo-ye-detector` | 大佛爷辨伪之术：剖技术范式、平台与中台之浮名设卡，辨真实工程之益与转嫁一线之累，直断取舍 |
 
 ### 使用示例
 
@@ -157,8 +158,8 @@
 # 用法: /learn 或 /learn 代码风格
 # 用法: /recall 或 /recall 认证模式
 
-# 尽收三十二宝
-/plugin install improve-prompt desktop-notify natural-writing structured-responder foundational-principles quality-standards programming-workflow testing-guidelines planning-workflow ba-collaboration response-guidelines sequential-thinking shortcut-system zellij-control session-learn codex debate deep-research jpm-voice cline-kanban help-me-read uncharted jichang evolutionary-architecture exploring-generative-ai improve-skill no-bs github-repo-osint fuck talk-behavior note restating-complete-answers
+# 尽收三十三宝
+/plugin install improve-prompt desktop-notify natural-writing structured-responder foundational-principles quality-standards programming-workflow testing-guidelines planning-workflow ba-collaboration response-guidelines sequential-thinking shortcut-system zellij-control session-learn codex debate deep-research jpm-voice cline-kanban help-me-read uncharted jichang evolutionary-architecture exploring-generative-ai improve-skill no-bs github-repo-osint fuck talk-behavior note restating-complete-answers da-fo-ye-detector
 ```
 
 ## 天工开物篇：OpenCode 仙器
