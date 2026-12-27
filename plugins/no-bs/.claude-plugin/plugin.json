@@ -1,7 +1,7 @@
 {
   "name": "no-bs",
-  "version": "0.2.0",
-  "description": "[Skill] No BS - 基于证据直接定性、行为层 5W1H 讲解、自明表达与事后人话重述，在整场 session 持续去 GPT 腔。",
+  "version": "0.2.1",
+  "description": "[Skill] No BS - 基于证据直接定性、删除免责声明与废话、自明表达、裸调用即重述，整场 session 持续生效并按场景叠加调用 talk-behavior 与 da-fo-ye-detector（no-bs 规则全程生效）。",
   "author": {
     "name": "cuipengfei",
     "email": "cuipengfei@gmail.com"
@@ -14,9 +14,8 @@
     "anti-sycophancy",
     "evidence-based",
     "anti-ai-slop",
+    "no-disclaimers",
     "writing-style",
-    "talk-behavior",
-    "self-evident",
-    "5w1h"
+    "self-evident"
   ]
 }

@@ -134,10 +134,10 @@
 | 📚 Learning      | `evolutionary-architecture` | 进化式架构知识库 - 适应性函数、增量变更、架构量子 |
 | 📚 Learning | `exploring-generative-ai` | Exploring Generative AI 知识库 - 官方 31 篇文章 + 1 篇官方后续文，覆盖 coding assistants、agentic coding、harness engineering、context engineering 与 local models |
 | 🤝 Collaboration | `improve-skill`            | 改进现有 skill：判定来源，按会话证据补缺口或提炼经验 |
-| 🤝 Collaboration | `no-bs`                    | 基于证据直接定性、行为层 5W1H 讲解、自明表达与 `bro` 事后人话重述，持续去 GPT 腔 |
+| 🤝 Collaboration | `no-bs`                    | 基于证据直接定性、删净免责声明与废话、自明表达、裸调用即重述，持续生效并叠加调用 `talk-behavior` 与 `da-fo-ye-detector` |
 | 🔧 Tools         | `github-repo-osint`        | GitHub 仓库情报研究：分层简报 + star 真实性档位 + 证据分级 |
 | 🔧 Tools         | `fuck`                     | 用户强烈指出 agent 离谱时回看偏差并校正方向 |
-| 🛠 Productivity  | `talk-behavior`            | 按提问说明用途、流程和机制，保留必要名称、精确数字与条件，省略无关实现 |
+| 🛠 Productivity  | `talk-behavior`            | 先立高层概览与 5W1H（who/when/what/where/how/why），再带上下文按需讲解代码，防内部符号文字墙 |
 | 🛠 Productivity  | `note`                     | 会话笔记：保存重要信息，压缩后重新读取并补充当前对话 |
 | 🛠 Productivity  | `restating-complete-answers` | 收到反馈或纠错需修正上一条回复时，交付合并后的完整重述版而非补丁列表 |
 | 🛠 Productivity  | `da-fo-ye-detector` | 大佛爷检测器：剥离技术标准、平台与中台提案中的概念包装与设卡官僚，区分真实价值与成本转嫁并明确定性 |

@@ -134,10 +134,10 @@ Users can selectively install any combination:
 | 📚 Learning | `evolutionary-architecture` | Evolutionary architecture knowledge base - fitness functions, incremental change, architectural quanta |
 | 📚 Learning | `exploring-generative-ai` | Exploring Generative AI knowledge base - 31 official articles plus 1 official follow-up on coding assistants, agentic coding, harness engineering, context engineering, and local models |
 | 🤝 Collaboration | `improve-skill` | Improve existing skills: determine source repo, patch gaps or distill lessons from session evidence |
-| 🤝 Collaboration | `no-bs` | Evidence-based verdicts, behavior-first 5W1H explanations, self-evident writing, and `bro`-style plain restatements without GPT slop |
+| 🤝 Collaboration | `no-bs` | Evidence-based verdicts, zero disclaimers or fluff, self-evident writing, bare-call restate, persistent mode composing `talk-behavior` and `da-fo-ye-detector` while keeping no-bs active |
 | 🔧 Tools | `github-repo-osint` | GitHub repo intelligence: layered brief, star authenticity tiering, evidence-graded conclusions |
 | 🔧 Tools | `fuck` | When the user calls out the agent's blunder, review the drift and correct course |
-| 🛠 Productivity | `talk-behavior` | Explain the use, flow, or mechanism the question calls for; preserve needed names, exact numbers, and conditions, and omit irrelevant implementation details |
+| 🛠 Productivity | `talk-behavior` | Lead with high-level overview and 5W1H (who/when/what/where/how/why), then introduce code in context to avoid out-of-context symbol walls |
 | 🛠 Productivity | `note` | Session notes: save important information and reread it after compaction to supplement the remaining context |
 | 🛠 Productivity | `restating-complete-answers` | When revising a previous reply after feedback or correction, deliver the complete restated answer rather than a patch list |
 | 🛠 Productivity | `da-fo-ye-detector` | Da-Fo-Ye detector: separate real engineering value from buzzword rebranding, gatekeeping platforms, and cost shifted onto frontline developers, with a clear adopt/skip verdict |
